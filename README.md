@@ -12,7 +12,7 @@ Bilgisayara Giriş dersi GitHub uygulaması. Amaç C öğrenmek değil, **GitHub
 
 ## Tur 2: Ortak dosyaya ekleme (bilerek çakışma)
 
-`ortak.c` dosyasındaki "BURAYA EKLEYİN" bölümüne **bir satır** ekle ve yeniden pull request aç.
+`ortak.c` dosyasındaki "BURAYA EKLEYİN" bölümüne **bir satır** ekle (bir `printf` satırı ya da yorum satırı) ve yeniden pull request aç.
 Aynı yere yazan arkadaşınla çakışma çıkarsa birlikte çözeceğiz.
 
 ## Kurallar

@@ -1,7 +1,16 @@
 /* Sınıf projesi: ortak dosya
-   Bu dosyada program kodu yoktur; sadece yorum satırları vardır.
-   Tur 2'de aşağıdaki bölüme BİR satır yorum ekleyin. */
+   Herkes aşağıdaki bölüme BİR satır ekler (Tur 2).
+   Yeni bir printf satırı ya da bir yorum satırı yazabilirsiniz. */
 
-/* ---- BURAYA EKLEYİN ---- */
+#include <stdio.h>
 
-/* ---- BURAYA EKLEYİN (bitiş) ---- */
+int main(void)
+{
+    printf("Bilgisayara Giriş sınıfı merhaba diyor!\n");
+
+    /* ---- BURAYA EKLEYİN ---- */
+
+    /* ---- BURAYA EKLEYİN (bitiş) ---- */
+
+    return 0;
+}
